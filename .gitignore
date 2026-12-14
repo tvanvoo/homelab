@@ -1,0 +1,20 @@
+# Secrets and credentials
+*.key
+*.pem
+*.env
+.env*
+id_rsa*
+id_ed25519*
+*.kdbx
+
+# Lab exports that may hold real IPs, hostnames, or passwords
+*.pcap
+*.pcapng
+*.ovpn
+*.log
+secrets/
+private/
+
+# Editor and OS junk
+.DS_Store
+*.swp
