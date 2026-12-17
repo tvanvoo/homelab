@@ -10,4 +10,6 @@ Write-ups of real problems I diagnosed in the lab. Each report covers symptoms, 
 |---|---|---|
 | [Main desktop link negotiating at 100 Mbps](01-host-pc-fast-ethernet-link.md) | Hardware / cabling | Completed |
 | [Blue screens from a failed AIO cooler](03-blue-screens-failed-aio-cooler.md) | Hardware / cooling | Completed |
+| [Unstable RAM profile fixed by a BIOS update](04-unstable-ram-profile-bios-update.md) | Hardware / firmware | Completed |
+| [No POST after a CPU upgrade, fixed with a BIOS update](05-cpu-upgrade-no-post-bios-support.md) | Hardware / firmware | Completed |
 | Lab-to-Wazuh connectivity | Networking / firewall | Planned |
