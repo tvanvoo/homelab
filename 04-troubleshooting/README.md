@@ -12,4 +12,5 @@ Write-ups of real problems I diagnosed in the lab. Each report covers symptoms, 
 | [Blue screens from a failed AIO cooler](03-blue-screens-failed-aio-cooler.md) | Hardware / cooling | Completed |
 | [Unstable RAM profile fixed by a BIOS update](04-unstable-ram-profile-bios-update.md) | Hardware / firmware | Completed |
 | [No POST after a CPU upgrade, fixed with a BIOS update](05-cpu-upgrade-no-post-bios-support.md) | Hardware / firmware | Completed |
+| [Overheating on older PCs from dust and thermal paste](07-overheating-dust-and-thermal-paste.md) | Hardware / cooling | Completed |
 | Lab-to-Wazuh connectivity | Networking / firewall | Planned |
