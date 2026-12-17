@@ -9,5 +9,5 @@ Write-ups of real problems I diagnosed in the lab. Each report covers symptoms, 
 | Report | Area | Status |
 |---|---|---|
 | [Main desktop link negotiating at 100 Mbps](01-host-pc-fast-ethernet-link.md) | Hardware / cabling | Completed |
+| [Blue screens from a failed AIO cooler](03-blue-screens-failed-aio-cooler.md) | Hardware / cooling | Completed |
 | Lab-to-Wazuh connectivity | Networking / firewall | Planned |
-- [03 - Blue screens and hard freezes caused by a failed AIO cooler](03-blue-screens-failed-aio-cooler.md)
